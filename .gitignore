@@ -1,4 +1,5 @@
 .env
+.env.example
 members.db
 __pycache__/
 *.pyc
